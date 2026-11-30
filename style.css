@@ -323,3 +323,41 @@ h3 { font-size: 1.05rem; display: flex; align-items: center; gap: .6rem; margin-
 
 /* logo weight to match the brand board */
 .logo-word, .nav-logo { font-weight: 500; }
+
+/* ---------- pop up ---------- */
+.popup-flag {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 2rem;
+  font-family: var(--mono); font-size: .9rem; font-weight: 500;
+  text-decoration: none; color: var(--ink);
+  background: var(--paper); border: 2px solid var(--ink);
+  padding: 8px 14px;
+}
+.popup-flag:hover { background: var(--leaf); border-color: var(--leaf); color: #fff; }
+.popup-flag:hover .sq { background: #fff !important; }
+.hero .popup-flag + .tagline { margin-top: 1.2rem; }
+.popup { background: var(--paper); border-top: 1px solid rgba(31,33,29,.1); }
+.popup-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: start; }
+.events { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.event { background: var(--cream); padding: 16px 16px 18px; }
+.event p { margin: 0; }
+.event-date { font-family: var(--mono); font-size: 1rem; display: flex; align-items: center; gap: 8px; }
+.event-date strong { font-weight: 700; }
+.event-day { font-family: var(--mono); font-size: .8rem; color: var(--muted, #5d6058); margin: 2px 0 10px 18px !important; }
+.event-place { font-family: var(--mono); font-weight: 700; color: var(--leaf); font-size: 1.05rem; }
+.event-addr { font-family: var(--mono); font-size: .85rem; color: var(--leaf); text-underline-offset: 3px; }
+.flavors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; }
+.flavors li { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: .92rem; }
+.swatch { width: 22px; height: 22px; flex: none; display: inline-block; }
+.popup-flyer { margin: 0; background: #fff; padding: 10px; border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--leaf); }
+.popup-flyer img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  .popup-grid { grid-template-columns: 1fr; gap: 32px; }
+  .popup-flyer { max-width: 460px; }
+}
+@media (max-width: 640px) {
+  .events { grid-template-columns: 1fr; }
+  .flavors { grid-template-columns: repeat(2, 1fr); }
+}
+.event-date { font-size: .9rem; white-space: nowrap; }
+.event-addr { display: inline-block; }
