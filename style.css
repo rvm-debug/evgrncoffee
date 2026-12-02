@@ -365,3 +365,5 @@ h3 { font-size: 1.05rem; display: flex; align-items: center; gap: .6rem; margin-
 /* ---------- barista application ---------- */
 .btn-apply { background: var(--leaf); border-color: var(--leaf); color: #fff; }
 .btn-apply:hover { box-shadow: 4px 4px 0 var(--lime); }
+.btn-apply-top { border-color: var(--leaf); color: var(--leaf); }
+.btn-apply-top:hover { background: var(--leaf); color: #fff; }
