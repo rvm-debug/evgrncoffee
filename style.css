@@ -361,3 +361,7 @@ h3 { font-size: 1.05rem; display: flex; align-items: center; gap: .6rem; margin-
 }
 .event-date { font-size: .9rem; white-space: nowrap; }
 .event-addr { display: inline-block; }
+
+/* ---------- barista application ---------- */
+.btn-apply { background: var(--leaf); border-color: var(--leaf); color: #fff; }
+.btn-apply:hover { box-shadow: 4px 4px 0 var(--lime); }
